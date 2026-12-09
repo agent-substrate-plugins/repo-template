@@ -7,3 +7,9 @@ plugin repositories. Name the repository for the plugin API it implements and
 then its backend, as described in
 [Plugins](https://github.com/agent-substrate/substrate/blob/8f0237461a0bd05492ef345b0e7b7ff2ed3c07f5/docs/dev/code-layout.md#plugins),
 and replace this file with a README for the plugin.
+
+## Community
+
+See the Agent Substrate [community information](https://github.com/agent-substrate/substrate#community).
+
+Participation in the Agent Substrate project is governed by the [CNCF Code of Conduct](https://github.com/cncf/foundation/blob/main/code-of-conduct.md)
